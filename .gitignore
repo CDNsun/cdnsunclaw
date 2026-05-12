@@ -1,0 +1,5 @@
+MEMORY.json
+SESSIONS.json
+.env
+__pycache__/
+.venv/
